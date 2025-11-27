@@ -1,0 +1,35 @@
+ti-management-app/
+├── backend/
+│   ├── main.py
+│   ├── routes/         
+│   │   ├── __init__.py
+│   │   ├── equipos.py
+│   │   ├── proveedores.py
+│   │   └── mantenimientos.py
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── proveedores_service.py
+│   │   ├── equipos_service.py
+│   │   └── mantenimiento_service.py
+│   ├── models/
+│   │   ├── __init__.py
+│   │   └── schemas.py
+│   ├── venv
+│   ├── config.py
+│   ├── requirements.txt
+│   └── .env
+├── frontend/
+│   ├── venv
+│   ├── app.py
+│   ├── pages/
+│   │   ├── __init__.py
+│   │   ├── dashboard.py
+│   │   ├── proveedores.py
+│   │   ├── equipos.py
+│   │   ├── mantenimiento.py
+│   │   └── reportes.py
+│   ├── utils/
+│   │   ├── __init__.py
+│   │   └── report_generator.py
+│   ├── requirements.txt
+│   └── .env
