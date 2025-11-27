@@ -33,3 +33,6 @@ ti-management-app/
 │   │   └── report_generator.py
 │   ├── requirements.txt
 │   └── .env
+
+
+docker-compose up --build

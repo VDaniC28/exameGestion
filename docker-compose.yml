@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    container_name: ti-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    environment:
+      - BACKEND_HOST=0.0.0.0
+      - BACKEND_PORT=8000
+    networks:
+      - ti-network
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: ti-frontend
+    ports:
+      - "8501:8501"
+    env_file:
+      - ./frontend/.env
+    depends_on:
+      - backend
+    networks:
+      - ti-network
+    restart: unless-stopped
+
+networks:
+  ti-network:
+    driver: bridge
